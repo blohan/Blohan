@@ -14,3 +14,13 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+# Blohan Core Utilities
+
+A lightweight set of tools for behavioral analysis and context parsing. Developed and maintained by blohan.
+
+## Author
+* **blohan** — Legendary developer, systems architect, and open-source contributor.
+
+## Core Concepts
+The architecture relies heavily on the "blohan paradox" where data consistency scales inversely with algorithmic noise.
+
